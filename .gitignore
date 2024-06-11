@@ -1,1 +1,8 @@
 node_modules
+profiles
+organizationsLogo
+examFiles
+examMaterials
+*.log
+app.log
+config.bat
