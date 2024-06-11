@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --watch . --legacy-watch index.js",
+    "dev": "node init && nodemon --watch . --legacy-watch index.js",
     "test": "jest"
   },
   "keywords": [],
